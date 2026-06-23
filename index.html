@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="page">
+    <div class="scene">
+      <div class="landscape" aria-hidden="true">
+        <svg class="landscape-svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+          <defs>
+            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#dce8dc"/>
+              <stop offset="100%" stop-color="#c9bdd8"/>
+            </linearGradient>
+          </defs>
+          <rect width="800" height="500" fill="url(#sky)"/>
+          <path d="M0 320 L120 180 L220 260 L340 120 L480 240 L620 100 L800 220 L800 500 L0 500 Z" fill="#5a4a78"/>
+          <path d="M0 360 L180 240 L300 310 L420 200 L560 290 L720 210 L800 280 L800 500 L0 500 Z" fill="#7a6a98"/>
+          <path d="M0 400 L100 320 L240 370 L380 280 L520 350 L660 290 L800 340 L800 500 L0 500 Z" fill="#9a8ab8"/>
+          <path d="M0 430 L160 360 L320 400 L480 330 L640 390 L800 370 L800 500 L0 500 Z" fill="#b5a8cc"/>
+          <path d="M0 460 L800 460 L800 500 L0 500 Z" fill="#2e2240"/>
+          <g fill="#1f1630" opacity="0.9">
+            <rect x="20" y="440" width="8" height="60"/>
+            <polygon points="24,440 4,470 44,470"/>
+            <rect x="45" y="450" width="6" height="50"/>
+            <polygon points="48,450 32,472 64,472"/>
+            <rect x="70" y="435" width="10" height="65"/>
+            <polygon points="75,435 55,465 95,465"/>
+            <rect x="100" y="445" width="7" height="55"/>
+            <polygon points="103,445 88,468 118,468"/>
+            <rect x="130" y="438" width="9" height="62"/>
+            <polygon points="134,438 118,462 150,462"/>
+            <rect x="720" y="442" width="8" height="58"/>
+            <polygon points="724,442 704,468 744,468"/>
+            <rect x="745" y="448" width="7" height="52"/>
+            <polygon points="748,448 733,470 763,470"/>
+            <rect x="770" y="440" width="9" height="60"/>
+            <polygon points="774,440 758,462 790,462"/>
+          </g>
+          <g fill="#fff" opacity="0.7">
+            <path d="M620 80 Q622 78 624 80 Q622 82 620 80"/>
+            <path d="M640 95 Q643 92 646 95 Q643 98 640 95"/>
+            <path d="M655 75 Q657 73 659 75 Q657 77 655 75"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="login-card">
+        <h1 class="login-title">Login</h1>
+
+        <form class="login-form" action="#" method="post">
+          <div class="field">
+            <input type="email" id="email" name="email" placeholder="Email ID" required>
+            <span class="field-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="5" width="20" height="14" rx="2"/>
+                <path d="M2 7l10 7 10-7"/>
+              </svg>
+            </span>
+          </div>
+
+          <div class="field">
+            <input type="password" id="password" name="password" placeholder="Password" required>
+            <span class="field-icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="5" y="11" width="14" height="10" rx="2"/>
+                <path d="M8 11V8a4 4 0 0 1 8 0v3"/>
+              </svg>
+            </span>
+          </div>
+
+          <div class="form-row">
+            <label class="remember">
+              <input type="checkbox" name="remember" checked>
+              <span class="checkmark"></span>
+              Remember me
+            </label>
+            <a href="#" class="forgot-link">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="login-btn">Login</button>
+        </form>
+
+        <p class="register-text">
+          Don't have an account? <a href="#" class="register-link">Register</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
